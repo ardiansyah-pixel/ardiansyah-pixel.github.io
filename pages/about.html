@@ -2,18 +2,18 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About - SmartIn</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet" >
+    <link href="../assets/css/style.css" rel="stylesheet" >
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" >
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" >
   </head>
   <body>
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
       <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">
+      <a class="navbar-brand fw-bold" href="../index.html">
         SmartIn
       </a>
       <button class="navbar-toggler" type="button"
@@ -23,12 +23,12 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="kelas.html">Kelas</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link" href="signin.html">Sign In</a></li>
-          <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+          <li class="nav-item"><a class="nav-link signin-btn" href="signin.html">Sign In</a></li>
+          <li class="nav-item"><a class="nav-link signup-btn" href="signup.html">Sign Up</a></li>
         </ul>
       </div>
     </div>
@@ -43,23 +43,34 @@
       </p>
       <h3>Tim Mentor</h3>
       <div class="row text-center">
-        <div class="col-md-4">
-          <img src="assets/mentor/fery.jpg" class="img-fluid rounded">
+        <div class="col-12 col-sm-6 col-lg-4 mb-4">
+          <img src="../assets/img/mentor/fery.jpg" class="about-img">
           <h5 class="mt-2">Ferry Irwandi</h5>
         </div>
-        <div class="col-md-4">
-          <img src="assets/mentor/nana.jpg" class="img-fluid rounded">
+        <div class="col-12 col-sm-6 col-lg-4 mb-4">
+          <img src="../assets/img/mentor/nana.jpg" class="about-img">
           <h5 class="mt-2">Najwa Shihab</h5>
         </div>
-        <div class="col-md-4">
-          <img src="assets/mentor/jerome.jpg" class="img-fluid rounded">
+        <div class="col-12 col-sm-6 col-lg-4 mb-4">
+          <img src="../assets/img/mentor/jerome.jpg" class="about-img">
           <h5 class="mt-2">Jerome Polin</h5>
         </div>
       </div>
       <h3 id="Kegiatan" class="mt-5">Foto Kegiatan Belajar</h3>
-      <img src="assets/foto/1.jpg" class="img-fluid rounded shadow">
-      <img src="assets/foto/2.jpg" class="img-fluid rounded shadow">
-      <img src="assets/foto/3.jpg" class="img-fluid rounded shadow">
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-md-6 col-lg-4">
+          <img src="../assets/img/foto/1.jpg"
+          class="about-img shadow">
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <img src="../assets/img/foto/2.jpg"
+          class="about-img shadow">
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <img src="../assets/img/foto/3.jpg"
+          class="about-img shadow">
+        </div>
+      </div>
     </div>
     <!-- FOOTER -->
     <footer class="mini-footer">

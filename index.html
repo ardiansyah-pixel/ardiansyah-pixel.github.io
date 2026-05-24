@@ -6,7 +6,7 @@
         <title>SmartIn</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" >
-        <link href="css/style.css" rel="stylesheet" >
+        <link href="assets/css/style.css" rel="stylesheet" >
     </head>
     <body>
         <!-- NAVBAR -->
@@ -19,11 +19,11 @@
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="kelas.html">Kelas</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        <li class="nav-item"><a class="nav-link" href="signin.html">Sign In</a></li>
-                        <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/kelas.html">Kelas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link signin-btn" href="pages/signin.html">Sign In</a></li>
+                        <li class="nav-item"><a class="nav-link signup-btn" href="pages/signup.html">Sign Up</a></li>
                     </ul>
                 </div>
             </div>
@@ -31,7 +31,7 @@
         <!-- HERO -->
         <section class="hero py-5">
             <div class="container">
-                <div class="row align-items-center">
+                <div class="row align-items-center gy-5">
                     <div class="col-md-6">
                         <h1 class="fw-bold display-5">
                             Belajar Jadi Lebih Mudah Bersama SmartIn
@@ -40,7 +40,7 @@
                             Platform bimbingan belajar modern untuk membantu siswa memahami materi dengan lebih efektif.
                         </p>
                         <a href="signup.html" class="btn btn-primary me-2">Mulai Belajar</a>
-                        <a href="mapel.html" class="btn btn-outline-primary">Lihat Kelas</a>
+                        <a href="kelas.html" class="btn btn-outline-primary">Lihat Kelas</a>
                     </div>
                     <div class="col-md-6 text-center">
                         <img src="assets/hero.png" class="img-fluid" alt="">
@@ -53,7 +53,7 @@
             <div class="container text-center">
                 <h2 class="mb-5 fw-bold">Fitur Unggulan</h2>
                 <div class="row">
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow text-center">
                             <div class="feature-icon">
                                 <i class="bi bi-person-workspace"></i>
@@ -62,7 +62,7 @@
                         <p>Belajar bersama mentor berpengalaman.</p>
                         </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow text-center">
                             <div class="feature-icon">
                                 <i class="bi bi-laptop"></i>
@@ -71,7 +71,7 @@
                         <p>Akses kelas kapan saja dan dimana saja.</p>
                         </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow text-center">
                             <div class="feature-icon">
                             <i class="bi bi-book"></i>
@@ -88,7 +88,7 @@
             <div class="container text-center">
                 <h2 class="fw-bold mb-5">Paket Harga</h2>
                 <div class="row">
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow">
                             <h3>Paket Basic</h3>
                             <h2>Rp150K / Bulan</h2>
@@ -99,9 +99,10 @@
                                 <li><i class="text-success">✔</i> Akses latihan soal online</li>
                                 <li><i class="text-success">✔</i> Grup diskusi eksklusif</li>
                             </ul>
+                            <button class="btn btn-primary">Pilih</button>
                         </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow border-primary">
                             <h3>Paket Juara</h3>
                             <h2>Rp300K / Bulan</h2>
@@ -117,7 +118,7 @@
                             <button class="btn btn-primary">Pilih</button>
                         </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow">
                             <h3>Kelas Private</h3>
                             <h2>Rp400K / Bulan</h2>
@@ -130,6 +131,7 @@
                                 <li><i class="text-success">✔</i> Konsultasi langsung dengan mentor</li>
                                 <li><i class="text-success">✔</i> Pembelajaran lebih intensif dan nyaman</li>
                             </ul>
+                            <button class="btn btn-primary">Pilih</button>
                         </div>
                     </div>
                 </div>
@@ -140,19 +142,19 @@
             <div class="container text-center">
                 <h2 class="fw-bold mb-5">Testimonial</h2>
                 <div class="row">
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow">
                             <p>"Belajarnya mudah dipahami!"</p>
                             <h5>- Andi</h5>
                         </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow">
                             <p>"Mentornya sangat membantu."</p>
                             <h5>- Sinta</h5>
                         </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-4">
                         <div class="card p-4 shadow">
                             <p>"Nilai sekolah saya meningkat."</p>
                             <h5>- Budi</h5>
@@ -162,11 +164,16 @@
             </div>
         </section>
         <!-- FOOTER -->
-        <footer class="bg-primary text-white py-4">
-            <div class="container text-center">
-                <h5>SmartIn</h5>
-                <p>Instagram | Facebook | YouTube</p>
-                <p>Email: SmartIn@gmail.com</p>
+        <footer class="mini-footer">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center flex-wrap">
+                    <h5>SmartIn</h5>
+                    <div class="footer-icon">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-facebook"></i>
+                        <i class="bi bi-youtube"></i>
+                    </div>
+                </div>
             </div>
         </footer>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
